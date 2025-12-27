@@ -37,14 +37,17 @@
 ## Phase 4: Frontend Development (React)
 - [x] **Asset Migration**
     - Move `assets/img`, `assets/css`, `assets/js` (if needed) to `client/public/assets`.
+    - **Fixed**: Removed corrupt HTML files from `assets/css` and `assets/js` that were masking as CSS/JS.
+    - **Fixed**: Removed conflicting default Vite `style.css`.
+    - **Fixed**: Added CDNs for Bootstrap, FontAwesome, Animate.css, Slick, Magnific Popup.
 - [x] **Create Layout Components**
     - **Navbar**: Converted `Header.jsx`.
-    - **Footer**: Converted `Footer.jsx`.
+    - **Footer**: Converted `Footer.jsx` (Fixed build issues).
 - [x] **Create Page Components**
-    - **Home Page**: Created `Home.jsx` with `Hero` component.
-    - **Property Listing Page**: Pending API integration.
-    - **Property Details Page**: Pending API integration.
-    - **Static Pages**: Created placeholders for `About`, `Contact`.
+    - **Home Page**: Created `Home.jsx` with `Hero` and `PropertyCard`.
+    - **Property Listing Page**: Created `PropertyListing.jsx`.
+    - **Property Details Page**: Created `PropertyDetails.jsx`.
+    - **Static Pages**: Created `About.jsx`, `Contact.jsx`, `CSR.jsx`, `Career.jsx`, `Media.jsx`, `Terms.jsx`, `Privacy.jsx`.
 - [ ] **Integrate Functionality**
     - Connect Contact Forms to the `POST /api/inquiries` endpoint.
     - Implement Search/Filter functionality on the properties page.
