@@ -1,0 +1,79 @@
+h1 {
+	font-size: 32px;
+	text-wrap: wrap;
+	text-align: center;
+	color: #005b52;
+	margin-top: 2rem;
+}
+
+h2 {
+	padding-block: 1rem;
+	margin: 0;
+	font-size: 26px;
+	color: #005b52;
+}
+
+h3 {
+	font-size: 22px;
+	color: #3a322d;
+	margin-top: 1rem;
+	padding-block: 1rem;
+}
+
+
+
+.blog-carousel {
+	position: relative;
+	background: #ffffff;
+	overflow: clip;
+}
+.blog-carousel .swiper-horizontal {
+	overflow: clip;
+}
+.developer-carousel {
+    overflow: hidden;
+    width: 100%;
+    margin-inline: auto;
+    padding-bottom: 2rem;
+}
+
+
+.developer-carousel .swiper-button-prev,
+.developer-carousel .swiper-button-next,
+.blog-carousel .swiper-button-prev,
+.blog-carousel .swiper-button-next {
+	width: 40px;
+	height: 40px;
+	color: #ffffff;
+	top: 50%;
+	transform: translateY(-50%);
+}
+.developer-carousel .swiper-button-prev svg,
+.developer-carousel .swiper-button-next svg,
+.blog-carousel .swiper-button-prev svg,
+.blog-carousel .swiper-button-next svg {
+	width: 30px;
+	height: 30px;
+}
+
+.developer-card h3 {
+	font-size: 14px;
+}
+
+.blog-carousel img {
+	border-radius: 4px;
+}
+.blog-carousel h3 {
+	font-size: 18px;
+	padding-top: 10px;
+}
+.blog-carousel .swiper-pagination-bullet-active {
+	background: linear-gradient(90deg, #00796b, #009688, #26a69a);
+}
+
+
+.swiper-container {
+	padding: 10px;
+	margin-block: 20px;
+}
+

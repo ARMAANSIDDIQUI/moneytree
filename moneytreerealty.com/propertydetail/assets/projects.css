@@ -1,0 +1,73 @@
+h1 {
+	font-size: 32px;
+	background: -webkit-linear-gradient(left, #005b52, #d39f51);
+	background: linear-gradient(to right, #005b52, #d39f51);
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+	font-weight: 700;
+	padding-block: 1.2rem;
+}
+
+h2 {
+	padding-block: 1rem;
+	margin: 0;
+	font-size: 26px;
+	color: #005b52;
+}
+
+h3 {
+	font-size: 22px;
+	color: hsl(23, 13%, 20%);
+	margin-top: 1rem;
+}
+
+h5 {
+	font-size: 18px;
+}
+h5 + p {
+		font-size: 15px;
+	}
+@media (width < 700px) {
+	h1 {
+		font-size: 28px;
+	}
+	h2 {
+		font-size: 24px;
+	}
+	p {
+		text-align: left;
+	}
+	h5 {
+		font-size: 16px;
+	}
+	h5 + p {
+		font-size: 13px;
+	}
+}
+
+/* amenities DNT */
+.amenities-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+	gap: 20px;
+	padding: 20px;
+	background-color: #f5f5f5;
+}
+
+.amenity {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	background-color: #fff;
+	padding: 10px;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+	border-radius: 5px;
+	font-size: 14px;
+}
+
+.amenity i {
+	color: #009688;
+	font-size: 20px;
+}
+/* aminities end  */
